@@ -1,6 +1,6 @@
 Grundidee: <br>
 -Hocharbeiten vom "Nichts" bis zu einem Berater des Königs <br>
-<div style="margin-left:20px;">  ->verschiedene Wege sein Ansehen und Einfluss zu erhöhen <br>
+<div style="margin-left:20px;">  ->verschiedene Wege sein Ansehen und Einfluss zu erhöhen <br> </div>
 <div style="margin-left:20px;">    -> Kampf: Erhöhen des Ansehens durch erfolgreiche Kämpfe (besonders PvP-Kriegsgebiete, Arenenkämpfe) <br>
 <div style="margin-left:20px;">    -> Wissen: Erhöhen des Ansehens durch Räte, Wissenschaften <br>
 <div style="margin-left:20px;">    -> Machtspiele: Erhöhen des Ansehens durch Korruption, aufhetzen, Intrigen <br><br>

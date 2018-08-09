@@ -1,1 +1,1 @@
-Welcome to the Equilias wiki!
+Alles über das Politiksystem <a href 

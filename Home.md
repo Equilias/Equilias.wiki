@@ -1,1 +1,1 @@
-Alles über das Politiksystem <a href 
+Alles über das Politiksystem <a href="https://github.com/Equilias/Equilias/wiki/Politiksystem"> Politik </a>
